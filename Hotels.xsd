@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema">
+  <element name="Hotels">
+    <complexType>
+      <sequence>
+        <element name="Hotel" maxOccurs="unbounded">
+        </element>
+      </sequence>
+    </complexType>
+  </element>
+  <element name="Hotel">
+    <complexType>
+      <sequence>
+        <element name="Name" type="string"></element>
+        <element name="Phone" maxOccurs="unbounded"></element>
+        <element name="Address"></element>
+      </sequence>
+      <attribute name="Rating" type="float" use="optional"></attribute>
+    </complexType>
+  </element>
+  <element name="Address">
+    <complexType>
+      <sequence>
+        <element name="Number" type="integer"></element>
+        <element name="Street" type="string"></element>
+        <element name="City" type="string"></element>
+        <element name="State" type="string"></element>
+        <element name="Zip" type="integer"></element>
+      </sequence>
+      <attribute name="NearestAirport" type="string" use="required"></attribute>
+    </complexType>
+  </element>
+</schema>

@@ -1,0 +1,112 @@
+<Hotels>
+  <Hotel Rating="9.2">
+    <Name>Hampton Inn Kissimmee North</Name>
+    <Phone>407-997-7700</Phone>
+    <Address NearestAirport="Orlando International Airport">
+      <Number>151</Number>
+      <Street>CenterView Blvd</Street>
+      <City>Kissimmee</City>
+      <State>FL</State>
+      <Zip>34744</Zip>
+    </Address>
+  </Hotel>
+  <Hotel Rating="9.0">
+    <Name>Embassy Suites by Hilton Orlando Lake Buena Vista South</Name>
+    <Phone>407-597-4000</Phone>
+    <Address NearestAirport="Kissimmee Gateway Airport">
+      <Number>4955</Number>
+      <Street>Kyngs Heath Rd</Street>
+      <City>Kissimmee</City>
+      <State>FL</State>
+      <Zip>34746</Zip>
+    </Address>
+  </Hotel>
+  <Hotel Rating="8.4">
+    <Name>Red Lion Hotel Orlando Lake Buena Vista South- Near Disney</Name>
+    <Phone>407-997-2800</Phone>
+    <Address NearestAirport="Kissimmee Gateway Airport">
+      <Number>5150</Number>
+      <Street>W US Hwy 192</Street>
+      <City>Kissimmee</City>
+      <State>FL</State>
+      <Zip>34747</Zip>
+    </Address>
+  </Hotel>
+  <Hotel Rating="8.2">
+    <Name>Palazzo Lakeside Hotel</Name>
+    <Phone>407-507-8500</Phone>
+    <Address NearestAirport="Kissimmee Gateway Airport">
+      <Number>4944</Number>
+      <Street>W Irlo Bronson Hwy</Street>
+      <City>Kissimmee</City>
+      <State>FL</State>
+      <Zip>34746</Zip>
+    </Address>
+  </Hotel>
+  <Hotel Rating="8.2">
+    <Name>Destiny Palms Hotel Maingate West</Name>
+    <Phone>407-396-1600</Phone>
+    <Address NearestAirport="Kissimmee Gateway Airport">
+      <Number>8536</Number>
+      <Street>Irlo Bronson Memorial Highway</Street>
+      <City>Kissimmee</City>
+      <State>FL</State>
+      <Zip>34747</Zip>
+    </Address>
+  </Hotel>
+  <Hotel Rating="7.9">
+    <Name>Treasure Island - TI Las Vegas Hotel &amp; Casino</Name>
+    <Phone>702-894-7111</Phone>
+    <Address NearestAirport="Harry Reid International Airport">
+      <Number>3300</Number>
+      <Street>Las Vegas Blvd S</Street>
+      <City>Las Vegas</City>
+      <State>NV</State>
+      <Zip>89109</Zip>
+    </Address>
+  </Hotel>
+  <Hotel Rating="7.8">
+    <Name>Paris Las Vegas Hotel &amp; Casino</Name>
+    <Phone>877-796-2096</Phone>
+    <Address NearestAirport="Harry Reid International Airport">
+      <Number>3655</Number>
+      <Street>S Las Vegas Blvd</Street>
+      <City>Las Vegas</City>
+      <State>NV</State>
+      <Zip>89109</Zip>
+    </Address>
+  </Hotel>
+  <Hotel>
+    <Name>Flamingo Las Vegas Hotel &amp; Casino</Name>
+    <Phone>702-733-3111</Phone>
+    <Address NearestAirport="Harry Reid International Airport">
+      <Number>3555</Number>
+      <Street>Las Vegas Blvd S</Street>
+      <City>Las Vegas</City>
+      <State>NV</State>
+      <Zip>89109</Zip>
+    </Address>
+  </Hotel>
+  <Hotel Rating="7.5">
+    <Name>The LINQ Hotel &amp; Casino, A Caesars Destination</Name>
+    <Phone>800-634-6441</Phone>
+    <Address NearestAirport="Harry Reid International Airport">
+      <Number>3535</Number>
+      <Street>Las Vegas Blvd S</Street>
+      <City>Las Vegas</City>
+      <State>NV</State>
+      <Zip>89109</Zip>
+    </Address>
+  </Hotel>
+  <Hotel Rating="9.0">
+    <Name>Fontainebleau Las Vegas</Name>
+    <Phone>702-678-7777</Phone>
+    <Address NearestAirport="Harry Reid International Airport">
+      <Number>2777</Number>
+      <Street>S Las Vegas Blvd</Street>
+      <City>Las Vegas</City>
+      <State>NV</State>
+      <Zip>89109</Zip>
+    </Address>
+  </Hotel>
+</Hotels>
